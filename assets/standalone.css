@@ -1,6 +1,7 @@
 body{margin:0;padding:16px}main{max-width:1120px;margin:0 auto}.widget{margin:0}footer{margin-top:12px;font-size:12px;color:var(--text-muted)}footer a{color:inherit}@media(max-width:480px){body{padding:8px}}
 /* Compact presentation for the cornering angles embed. */
-.angles-compact main{zoom:0.50}
+.angles-compact main{zoom:0.70}
+
 
 
 
