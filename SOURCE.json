@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/edcyr/openengineering",
+  "commit": "f6b67b0ff9593acf23483e384de30a750c9f5702",
+  "retrieved": "2026-12-14",
+  "license": "CC BY-NC-SA 4.0",
+  "files": {
+    "axes.js": "79df3f18d0bb94bfe24fddbd996a283073be9c31a663442d4b6f07160e2da48a",
+    "plot.js": "c5752662276eb9e03b9e835840ec83fc18c0651fe0f37232ec9c57d3e4779bde",
+    "components.js": "937b01352a2fec8d5b234d2f5ea43583bb20065e1db8b6538716ecd3c539d1da",
+    "course.css": "ce662895bb751b2037126a5d8225e50606d6b625afd239d4d1b93056bd88ea21"
+  }
+}
