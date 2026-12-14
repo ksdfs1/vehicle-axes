@@ -59,3 +59,11 @@ Open Engineering의 원본 `axes3d` 시뮬레이터만 실행하는 정적 웹�
 - Reset 후 세 각도가 0이고 시점은 유지되는가?
 - 좁은 화면과 다크 모드에서 읽을 수 있고 가로 잘림이 없는가?
 - Pages의 브라우저 콘솔 오류가 없고 Notion에서도 동일하게 조작되는가?
+
+## 추가 시뮬레이터: Steer, sideslip and slip angles
+
+`angles.html`은 같은 원본 페이지의 `angles-top` 위젯을 분리한 파일입니다. 원본 설명문, SAE/ISO 전환, 네 가지 프리셋, 조향각·요율·사이드슬립·속도 슬라이더, 각도 확대/실제 크기 전환, 전후륜 슬립각 및 힘 방향 표시를 보존했습니다. 기존 assets를 공유하며 외부 라이브러리가 필요 없습니다. 원본과 동일한 CC BY-NC-SA 4.0 라이선스를 적용합니다.
+
+공개 주소: https://ksdfs1.github.io/vehicle-axes/angles.html
+
+2026-12-14 최소 DOM 로직 검사: 초기화, 네 슬라이더, SAE/ISO 전환 시 물리 자세 유지와 부호 전환, 네 프리셋, 확대/실제 크기 전환 시 수치 유지가 통과했습니다. `node angles-logic-test.cjs`로 재실행할 수 있습니다. 실제 브라우저 및 Notion 내부의 화면·조작 검증은 별도로 필요합니다.
